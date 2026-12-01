@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>台灣旅遊選單</title>
+    <style>
+        /* 移除清單預設樣式並設定按鈕版面 */
+        ul {
+            list-style-type: none;
+            padding: 0;
+            max-width: 400px;
+        }
+
+        /* 通用的按鈕基礎外觀樣式（適用於所有超連結） */
+        .menu-btn {
+            display: block;
+            width: 100%;
+            box-sizing: border-box; /* 確保 padding 不會撐破寬度 */
+            margin: 10px 0;
+            padding: 12px 20px;
+            background-color: #f0f0f0;
+            color: #333333;
+            text-decoration: none; /* 移除超連結底線 */
+            border: 1px solid #cccccc;
+            border-radius: 8px; /* 圓角效果 */
+            font-size: 16px;
+            text-align: left;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: all 0.2s ease; /* 讓動態效果更平滑 */
+            cursor: pointer;
+        }
+
+        /* 滑鼠懸停（Hover）在按鈕上時的視覺回饋 */
+        .menu-btn:hover {
+            background-color: #e0e0e0;
+            border-color: #999999;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transform: translateY(-1px); /* 輕微向上浮起感 */
+        }
+
+        /* 當按鈕被點擊（Active）時的縮壓效果 */
+        .menu-btn:active {
+            background-color: #d5d5d5;
+            transform: translateY(1px);
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>台灣旅遊選單</h1>
+    <h2>🇹🇼 探索台灣</h2>
+    <h3>R11213038</h3>
+
+    <p>請選擇您想了解的功能：</p>
+
+    <ul>
+        <!-- 1. 旅遊景點 - 連結至台灣觀光資訊網景點導覽 -->
+        <li>
+            <a class="menu-btn" href="https://taiwan.net.tw" target="_blank">
+                📍 <strong>旅遊景點</strong> 探索知名觀光景點
+            </a>
+        </li>
+
+        <!-- 2. 台灣美食 - 連結至台灣觀光資訊網美食導覽 -->
+        <li>
+            <a class="menu-btn" href="https://taiwan.net.tw" target="_blank">
+                🍜 <strong>台灣美食</strong> 特色美食與夜市小吃
+            </a>
+        </li>
+
+        <!-- 3. 交通方式 - 連結至台灣觀光資訊網交通指南 -->
+        <li>
+            <a class="menu-btn" href="https://taiwan.net.tw" target="_blank">
+                🚆 <strong>交通方式</strong> 捷運、公車與火車
+            </a>
+        </li>
+        
+        <!-- 4. 每日行程簡覽 -->
+        <li>
+           <a class="menu-btn" href="https://tinyurl.com/4um8h7re" target="_blank">
+                📝 <strong>韋明德AI</strong>
+            </a>
+        </li>
+    </ul>
+
+</body>
+</html>
